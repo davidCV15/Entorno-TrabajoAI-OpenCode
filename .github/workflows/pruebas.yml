@@ -1,0 +1,14 @@
+name: Pruebas del entorno
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  hook-y-topes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pruebas del hook de bloqueos
+        run: python3 .opencode/hooks/test_bloqueos.py
+      - name: AGENTS.md y reglas dentro de los topes
+        run: bash scripts/revisar-contexto.sh

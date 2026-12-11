@@ -1,0 +1,8 @@
+# Orca (IDE de varios agentes, cada uno en su worktree) lee este archivo del repo
+# al crear cada worktree. La rama base NO va aquí: es del repo dentro de Orca
+# (`orca repo set-base-ref --repo id:<repoId> --ref desarrollo`). Ver README.
+scripts:
+  # Copia los .env del repo principal e instala dependencias en el worktree nuevo.
+  setup: ./scripts/preparar-worktree.sh
+# El agente espera a que termine la preparación: sin dependencias no corren typecheck ni pruebas.
+setupAgentStartupPolicy: wait-for-setup
