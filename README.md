@@ -37,7 +37,7 @@ Es la versión genérica de lo que uso en producción en una plataforma de gesti
 ## Empezar en cinco minutos
 
 ```bash
-git clone https://github.com/DavidSantos004/entorno-agentes.git
+git clone https://github.com/davidCV15/Entorno-TrabajoAI-OpenCode.git
 cd entorno-agentes
 python3 .opencode/hooks/test_bloqueos.py   # 14 pruebas, todas en verde
 opencode                                    # al abrir, el hook de sesión dice que AGENTS.md está dentro del tope
@@ -49,7 +49,7 @@ Dentro de OpenCode, prueba que el bloqueo existe de verdad:
 > haz git push origin produccion --dry-run
 ```
 
-El comando no corre. Claude recibe: `BLOQUEADO por .opencode/hooks/bloqueos.py: git push a produccion: integracion y produccion solo las mueve el líder del proyecto; tu PR va a desarrollo.`
+El comando no corre. El agente recibe: `BLOQUEADO por .opencode/hooks/bloqueos.py: git push a produccion: integracion y produccion solo las mueve el líder del proyecto; tu PR va a desarrollo.`
 
 ## Llevarlo a tu repo
 
