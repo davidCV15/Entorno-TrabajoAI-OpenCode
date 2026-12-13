@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Contexto mínimo para Claude Code. Se carga en cada sesión, así que aquí va solo lo que aplica siempre. El resto vive en capas que se cargan bajo demanda (ver **Estructura de la documentación**).
+Contexto mínimo para OpenCode o cualquier agente. Se carga en cada sesión, así que aquí va solo lo que aplica siempre. El resto vive en capas que se cargan bajo demanda (ver **Estructura de la documentación**).
 
 ## Qué es este repo
 
@@ -40,12 +40,12 @@ Una frase. Stack en una línea. Enlace al repo.
 
 | Qué | Dónde | Cuándo se carga |
 |---|---|---|
-| Lo que aplica en toda sesión | `CLAUDE.md` | Siempre. Tope: 200 líneas / 20.000 caracteres |
+| Lo que aplica en toda sesión | `AGENTS.md` | Siempre. Tope: 200 líneas / 20.000 caracteres |
 | Reglas de un área, una frase cada una | `.opencode/rules/<area>.md` con `paths:` | Solo al tocar archivos de esa área |
 | Historia de cada feature o incidente | `docs/historia/F-0xx.md` | Nunca sola; con `grep` cuando hace falta el porqué |
 | Procedimientos de varios pasos | `.opencode/skills/<nombre>/SKILL.md` | Al invocar `/<nombre>` |
 
-Prohibido: narrativa aquí, una regla en dos archivos, reglas vigentes solo dentro de una nota de historia. `scripts/revisar-claude-md.sh` avisa al abrir sesión si algo pasa del tope.
+Prohibido: narrativa aquí, una regla en dos archivos, reglas vigentes solo dentro de una nota de historia. `scripts/revisar-agents-md.sh` avisa al abrir sesión si algo pasa del tope.
 
 ## Mantenimiento
 
